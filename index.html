@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David | Ingeniero de Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="blob-cont">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="blob blob-three"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">david<span class="dot">.</span>dev</div>
+        <ul class="nav-links">
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#about">Sobre mí</a></li>
+            <li><a href="#experience">Experiencia</a></li>
+            <li><a href="#skills">Habilidades</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="greeting">Hola, soy David</span>
+            <h1 class="glitch" data-text="Ingeniero de Software">Ingeniero de Software</h1>
+            <p class="subtitle">Creando experiencias digitales <span class="highlight">únicas</span> y <span
+                    class="highlight">profesionales</span>.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Contáctame <i class="fas fa-arrow-right"></i></a>
+                <a href="https://www.linkedin.com/in/hdavidvc/" target="_blank" class="btn btn-secondary"><i
+                        class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title">Sobre <span class="gradient-text">Mí</span></h2>
+            <div class="about-grid">
+                <div class="about-card glass">
+                    <i class="fas fa-code icon"></i>
+                    <h3>Desarrollador</h3>
+                    <p>Apasionado por escribir código limpio y eficiente. Experiencia en construir sistemas escalables y
+                        robustos.</p>
+                </div>
+                <div class="about-card glass">
+                    <i class="fas fa-rocket icon"></i>
+                    <h3>Innovador</h3>
+                    <p>Siempre buscando nuevas tecnologías y formas creativas de resolver problemas complejos.</p>
+                </div>
+                <div class="about-card glass">
+                    <i class="fas fa-users icon"></i>
+                    <h3>Colaborador</h3>
+                    <p>Creo en el trabajo en equipo y en la comunicación efectiva para lograr los mejores resultados.
+                    </p>
+                </div>
+            </div>
+            <div class="about-text glass">
+                <p>
+                    Soy un Ingeniero de Software con experiencia transformando ideas en realidad. Me especializo en
+                    crear aplicaciones web modernas que no solo funcionan perfectamente, sino que también se ven
+                    increíbles.
+                    <br><br>
+                    Mi objetivo es aportar valor a través de la tecnología, creando soluciones que impacten
+                    positivamente en los usuarios y en el negocio.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience section-padding">
+        <div class="container">
+            <h2 class="section-title">Mi <span class="gradient-text">Experiencia</span></h2>
+            <div class="experience-container">
+                <!-- Job 1 -->
+                <div class="job-card glass">
+                    <div class="job-header">
+                        <div class="company-logo-placeholder">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="job-info">
+                            <h3>Senior Software Engineer</h3>
+                            <h4>Empresa Tech (Nombre de la empresa)</h4>
+                            <span class="job-dates">Ene 2023 - Presente · 1 año 1 mes</span>
+                            <span class="job-location">Santo Domingo, República Dominicana · Híbrido</span>
+                        </div>
+                    </div>
+                    <div class="job-description">
+                        <ul>
+                            <li>Liderazgo técnico en el desarrollo de microservicios utilizando .NET Core y Azure.</li>
+                            <li>Diseño e implementación de arquitecturas escalables para alto tráfico.</li>
+                            <li>Mentoring técnico a desarrolladores junior y code reviews.</li>
+                            <li><strong>Tecnologías:</strong> C#, .NET 8, SQL Server, Azure, Angular.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="job-card glass">
+                    <div class="job-header">
+                        <div class="company-logo-placeholder" style="background: #0077b5;">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="job-info">
+                            <h3>Full Stack Developer</h3>
+                            <h4>Consultora IT (Nombre de la empresa)</h4>
+                            <span class="job-dates">Jun 2021 - Dic 2022 · 1 año 7 meses</span>
+                            <span class="job-location">Remoto</span>
+                        </div>
+                    </div>
+                    <div class="job-description">
+                        <ul>
+                            <li>Desarrollo de aplicaciones web SPA con React y Node.js.</li>
+                            <li>Optimización de bases de datos SQL para mejorar el rendimiento de consultas en un 40%.
+                            </li>
+                            <li>Integración de pasarelas de pago y APIs de terceros.</li>
+                            <li><strong>Tecnologías:</strong> React, TypeScript, Node.js, PostgreSQL, Docker.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="job-card glass">
+                    <div class="job-header">
+                        <div class="company-logo-placeholder" style="background: #239120;">
+                            <i class="fas fa-code-branch"></i>
+                        </div>
+                        <div class="job-info">
+                            <h3>Junior Software Developer</h3>
+                            <h4>Startup (Nombre de la empresa)</h4>
+                            <span class="job-dates">Ene 2019 - May 2021 · 2 años 5 meses</span>
+                            <span class="job-location">Santo Domingo, República Dominicana</span>
+                        </div>
+                    </div>
+                    <div class="job-description">
+                        <ul>
+                            <li>Mantenimiento correctivo y evolutivo de sistemas legacy.</li>
+                            <li>Desarrollo de nuevos módulos siguiendo metodologías ágiles (Scrum).</li>
+                            <li>Participación en la migración de servicios on-premise a la nube.</li>
+                            <li><strong>Tecnologías:</strong> Java, Spring Boot, MySQL, Git.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <h2 class="section-title">Mis <span class="gradient-text">Habilidades</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card glass" style="--color: #E34F26">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+                <div class="skill-card glass" style="--color: #1572B6">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+                <div class="skill-card glass" style="--color: #F7DF1E">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-card glass" style="--color: #61DAFB">
+                    <i class="fab fa-react"></i>
+                    <span>React</span>
+                </div>
+                <div class="skill-card glass" style="--color: #339933">
+                    <i class="fab fa-node"></i>
+                    <span>Node.js</span>
+                </div>
+                <div class="skill-card glass" style="--color: #007ACC">
+                    <i class="fas fa-database"></i>
+                    <span>SQL</span>
+                </div>
+                <div class="skill-card glass" style="--color: #f05032">
+                    <i class="fab fa-git-alt"></i>
+                    <span>Git</span>
+                </div>
+                <div class="skill-card glass" style="--color: #239120">
+                    <i class="fab fa-docker"></i>
+                    <span>Docker</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <h2 class="section-title">Proyectos <span class="gradient-text">Destacados</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass">
+                    <div class="project-image">
+                        <!-- Placeholder image generated with CSS/SVG if needed, or just a colored div for now -->
+                        <div class="project-img-placeholder"
+                            style="background: linear-gradient(45deg, #2b5876, #4e4376);">
+                            <i class="fas fa-laptop-medical"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sistema de Gestión Médica</h3>
+                        <p>Plataforma integral para gestión de pacientes y citas. Incluye historia clínica digital y
+                            facturación.</p>
+                        <div class="tech-tags">
+                            <span>.NET Core</span>
+                            <span>Angular</span>
+                            <span>SQL Server</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-sm"><i class="fab fa-github"></i> Código</a>
+                            <a href="#" class="btn-sm other"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass">
+                    <div class="project-image">
+                        <div class="project-img-placeholder"
+                            style="background: linear-gradient(45deg, #cc2b5e, #753a88);">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Dashboard</h3>
+                        <p>Panel administrativo para tiendas online con análisis de ventas en tiempo real y gestión de
+                            inventario.</p>
+                        <div class="tech-tags">
+                            <span>React</span>
+                            <span>Firebase</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-sm"><i class="fab fa-github"></i> Código</a>
+                            <a href="#" class="btn-sm other"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass">
+                    <div class="project-image">
+                        <div class="project-img-placeholder"
+                            style="background: linear-gradient(45deg, #42275a, #734b6d);">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>App de Finanzas Personales</h3>
+                        <p>Aplicación móvil para seguimiento de gastos y presupuesto personal con sincronización en la
+                            nube.</p>
+                        <div class="tech-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>SQLite</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-sm"><i class="fab fa-github"></i> Código</a>
+                            <a href="#" class="btn-sm other"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col about-col">
+                <h3>david<span class="dot">.</span>dev</h3>
+                <p>Ingeniero de Software apasionado por crear soluciones tecnológicas de alto impacto. Transformando
+                    ideas complejas en código elegante.</p>
+            </div>
+
+            <div class="footer-col links-col">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#experience">Experiencia</a></li>
+                    <li><a href="#projects">Proyectos</a></li>
+                    <li><a href="#skills">Habilidades</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contacto</h3>
+                <ul class="contact-list">
+                    <li><i class="fas fa-envelope"></i> david@example.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Santo Domingo, RD</li>
+                    <li>
+                        <div class="social-links-footer">
+                            <a href="https://www.linkedin.com/in/hdavidvc/" target="_blank"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">© 2025 David. Hecho con <i class="fas fa-bolt" style="color: #fca311;"></i> y estilo
+                "Gevi".</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
